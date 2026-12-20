@@ -1,9 +1,9 @@
 {
-    "version":  "0.10.0",
-    "date":  "2026-11-14",
-    "notes":  "Batch export for whole folders, Compare view, PSD / camera RAW / HEIC / AVIF / animated GIF, saving a translated picture, a shortcut list and a first-run tour.",
-    "page":  "https://github.com/BlakeMcRaven/IMG.WZRD-releases/releases/tag/v0.10.0",
-    "installer":  "IMG.WZRD-Setup-0.10.0.exe",
-    "sha256":  "3c6b9379e51e7c4e33ab3d42baa5dfa7d2765a391472306c3324a7b0b784700f",
-    "size":  17530797
+    "version":  "0.10.1",
+    "date":  "2026-12-19",
+    "notes":  "\"Ships",
+    "page":  "https://github.com/BlakeMcRaven/IMG.WZRD-releases/releases/tag/v0.10.1",
+    "installer":  "IMG.WZRD-Setup-0.10.1.exe",
+    "sha256":  "5a75cd8133c9ecc30cc9ba9d9736a244d692b7d2fc9fe9ab1e4f84fd75511487",
+    "size":  33097209
 }

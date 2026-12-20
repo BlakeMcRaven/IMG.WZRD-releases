@@ -12,6 +12,8 @@ A fast image viewer and editor for Windows.
 - Editor mode with layers, 83 effects and AI-assisted edits through your own AI account.
 - Translate text in a picture, right on the picture, and save the result.
 - Opens Photoshop files, DDS game textures, AVIF and animated GIFs besides the usual formats.
+- Mission planner with map symbols, and the NarcosLife logos built in: Lakeside Valley
+  Sheriff's Office units, award medals and training icons, Florida agencies and ranks.
 
 ## Download
 
@@ -29,7 +31,7 @@ each release lists the installer's SHA-256, and this command prints the same val
 the file you downloaded (use the name of your file):
 
 ```
-certutil -hashfile IMG.WZRD-Setup-0.10.0.exe SHA256
+certutil -hashfile IMG.WZRD-Setup-0.10.1.exe SHA256
 ```
 
 ## What it sends, and when
